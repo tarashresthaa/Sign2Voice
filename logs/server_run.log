@@ -1,0 +1,20 @@
+Spawn request: python=python gui=C:\Sign2Voice_Final\app\gui_main.py pid=19528
+Spawned python pid=16720 out=C:\Sign2Voice_Final\app\logs\python_stdout_1767881165660.log err=C:\Sign2Voice_Final\app\logs\python_stderr_1767881165660.log
+Spawn request: python=python gui=C:\Sign2Voice_Final\app\gui_main.py pid=19528
+Spawned python pid=22060 out=C:\Sign2Voice_Final\app\logs\python_stdout_1767881165825.log err=C:\Sign2Voice_Final\app\logs\python_stderr_1767881165825.log
+Spawn request: python=python gui=C:\Sign2Voice_Final\app\gui_main.py pid=19528
+Spawned python pid=4424 out=C:\Sign2Voice_Final\app\logs\python_stdout_1767881249369.log err=C:\Sign2Voice_Final\app\logs\python_stderr_1767881249369.log
+Python exited: code=0 signal=null
+Python exited: code=0 signal=null
+Spawn request: python=python gui=C:\Sign2Voice_Final\app\gui_main.py pid=20256
+Spawned python pid=14316 out=C:\Sign2Voice_Final\app\logs\python_stdout_1767881621260.log err=C:\Sign2Voice_Final\app\logs\python_stderr_1767881621260.log
+Spawn request: python=python gui=C:\Sign2Voice_Final\app\gui_main.py pid=20256
+Spawned python pid=22104 out=C:\Sign2Voice_Final\app\logs\python_stdout_1767881654642.log err=C:\Sign2Voice_Final\app\logs\python_stderr_1767881654642.log
+Python exited: code=0 signal=null
+Python exited: code=0 signal=null
+Spawn request: python=python gui=C:\Sign2Voice_Final\app\gui_main.py pid=11156
+Spawned python pid=11844 out=C:\Sign2Voice_Final\app\logs\python_stdout_1768218095897.log err=C:\Sign2Voice_Final\app\logs\python_stderr_1768218095897.log
+Spawn request: python=python gui=C:\Sign2Voice_Final\app\gui_main.py pid=11156
+Spawned python pid=15476 out=C:\Sign2Voice_Final\app\logs\python_stdout_1768218133816.log err=C:\Sign2Voice_Final\app\logs\python_stderr_1768218133816.log
+Python exited: code=0 signal=null
+Python exited: code=0 signal=null

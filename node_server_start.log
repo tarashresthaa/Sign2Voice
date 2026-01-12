@@ -1,0 +1,71 @@
+[dotenv@17.2.1] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+🚀 Server running on port 5000
+📊 Health check: http://localhost:5000/api/health
+✅ MongoDB connected successfully
+Unhandled error: ReferenceError: __dirname is not defined
+    at file:///c:/Sign2Voice_Final/app/Server/main.js:44:32
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:346:12)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:280:10)
+    at urlencodedParser (c:\Sign2Voice_Final\app\Server\node_modules\body-parser\lib\types\urlencoded.js:103:7)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+Unhandled error: ReferenceError: __dirname is not defined
+    at file:///c:/Sign2Voice_Final/app/Server/main.js:44:32
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:346:12)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:280:10)
+    at urlencodedParser (c:\Sign2Voice_Final\app\Server\node_modules\body-parser\lib\types\urlencoded.js:94:7)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+Unhandled error: ReferenceError: __dirname is not defined
+    at file:///c:/Sign2Voice_Final/app/Server/main.js:44:32
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:346:12)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:280:10)
+    at urlencodedParser (c:\Sign2Voice_Final\app\Server\node_modules\body-parser\lib\types\urlencoded.js:94:7)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+Unhandled error: ReferenceError: __dirname is not defined
+    at file:///c:/Sign2Voice_Final/app/Server/main.js:44:32
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:346:12)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:280:10)
+    at urlencodedParser (c:\Sign2Voice_Final\app\Server\node_modules\body-parser\lib\types\urlencoded.js:94:7)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+Unhandled error: ReferenceError: __dirname is not defined
+    at file:///c:/Sign2Voice_Final/app/Server/main.js:44:32
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:346:12)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:280:10)
+    at urlencodedParser (c:\Sign2Voice_Final\app\Server\node_modules\body-parser\lib\types\urlencoded.js:94:7)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+Unhandled error: ReferenceError: __dirname is not defined
+    at file:///c:/Sign2Voice_Final/app/Server/main.js:44:32
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+    at c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:346:12)
+    at next (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\index.js:280:10)
+    at urlencodedParser (c:\Sign2Voice_Final\app\Server\node_modules\body-parser\lib\types\urlencoded.js:94:7)
+    at Layer.handle [as handle_request] (c:\Sign2Voice_Final\app\Server\node_modules\express\lib\router\layer.js:95:5)
+^C
